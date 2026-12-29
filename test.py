@@ -5,7 +5,7 @@ from database import init_db
 
 init_db()
 
-agent = get_agent("gemini-2.5-flash")
+agent = get_agent("gemini-3.5-flash")
 
 
 config = {
@@ -16,7 +16,7 @@ config = {
 
 
 for message_chunk, metadata in agent.stream(
-    {'messages': [HumanMessage(content="What is My name?")]},
+    {'messages': [HumanMessage(content="What is Agentic AI? Explain with an example.")]},
     config= config,
     stream_mode= 'messages'):
 
