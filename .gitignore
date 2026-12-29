@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+Miniconda3.exe
+.env
+venv/
+.venv/
+__pycache__/
